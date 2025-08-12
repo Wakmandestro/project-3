@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SneakVibe</title>
+    <link rel="icon" href="./icon.jpg">
+    <link rel="stylesheet" href="./style.css">
+    <script src="./main.js" defer></script>
+</head>
+<body>
+    <header id="header">
+        <section id="haut">
+            <h2 id="top" class="header">SneakVibe</h2>
+            <div id="liste" class="header">
+                <a href="accueil.html" class="liste">Accueil</a>
+                <a href="produits.html" class="liste">Produits</a>
+                <a href="contact.html" class="liste">Contact</a>
+                <!-- <a  class="liste showcart" >
+                    <img src="./shopping_cart_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.png" alt="p">
+                </a> -->
+                <button id="panierslides" class="liste showcart">
+                    <img src="./shopping_cart_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.png" alt="p">
+                </button>
+            </div>
+            <div id="headerbutton">
+            <button id="slideicon">&#9776;</button>
+            </div>
+        </section>
+    </header>
+
+    <main>
+        <section id="partie2">
+            <div id="texte">
+                <p id="salut2">Des baskets qui allient tendance et confort en une seule paire</p>
+            </div>
+            <div class="transparent" id="img">
+                <img src="./img transparent.jpg" alt="" class="transparent">
+            </div>
+        </section>
+        <!-- SLIDE BAR -->
+        <div id="slidebar">
+            <button class="croix" id="croix-slidebar">
+                <img src="./close_24dp_000000_FILL0_wght400_GRAD0_opsz24.png" alt="close" >
+            </button>
+            <div id="slidebarlien">
+                <a href="accueil.html" class="liste" id="accueil">Accueil</a>
+                <a href="produits.html" class="liste" id="produitss">Produits</a>
+                <a href="contact.html" class="liste" id="contact">Contact</a>
+                <button id="panierslide" class="liste showcart">
+                    <img src="./shopping_cart_24dp_FFFFFF_FILL0_wght400_GRAD0_opsz24.png" alt="p">
+                </button>
+            </div>
+        </div>
+        <div id="Produits">
+            <h2>Produits</h2>
+        </div>
+        <div id="product-list">
+            <!-- <h2>Produits</h2> -->
+        </div>
+
+        <hr>
+
+        <div id="cart-container">
+            <button class="croix" id="croix-cart">
+                <img src="./close_24dp_000000_FILL0_wght400_GRAD0_opsz24.png" alt="close" >
+            </button>
+            <h2>VOTRE PANIER</h2>
+        </div>
+
+        <!-- <div id="Produits">
+            <h2>Produits</h2>
+        </div> -->
+        <!-- <section id="img2" class="display">
+            <div class="carte">
+                <img src="./img1.jpg" alt="adidas" class="img">
+                <p>Adidas samba</p>
+                <p>55000 FCFA</p>
+                <button class="acheter">acheter</button>
+                <button class="acheter" 
+                    data-name="Adidas samba" 
+                    data-price="55000" 
+                    data-image="./img1.jpg">
+                    acheter
+                </button>
+
+            </div>
+            <div class="carte">
+                <img src="./images (1).jpg" alt="nike sb bleue" class="img">
+                <p>Nike sb ocean</p>
+                <p>67500 FCFA</p>
+                <button class="acheter">acheter</button>
+                <button class="acheter" 
+                    data-name="Nike sb ocean" 
+                    data-price="67500" 
+                    data-image="./images (1).jpg">
+                    acheter
+                </button>
+
+            </div>
+            <div class="carte">
+                <img src="./img3.jpg" alt="jordan 1 bleue" class="img">
+                <p>Jordan 1 ocean</p>
+                <p>94000 FCFA</p>
+                <button class="acheter">acheter</button>
+                <button class="acheter" 
+                    data-name="jordan 1 bleue" 
+                    data-price="94000" 
+                    data-image="./img3.jpg">
+                    acheter
+                </button>
+   
+
+            </div>            
+            <div class="carte">
+                <img src="./img4.jpg" alt="jordan 4" class="img">
+                <P>Jordan 4 brick</P>
+                <p>104900</p>
+                <button class="acheter">acheter</button>
+                <button class="acheter" 
+                    data-name="Jordan 4 brick" 
+                    data-price="104900" 
+                    data-image="./img4.jpg">
+                    acheter
+                </button>
+ -->
+
+            </div>
+        </section>
+            <div id="promoSection" class="display">
+                <h2 class="codepromo">tu as un code promo ?</h2>
+
+                <div id="promo">
+                <input type="text" id="promoInput" placeholder="entrez votre code ici" class="acheter" >
+
+                <button id="applyPromo" class="acheter">Valider</button >
+                </div>
+
+                <div id="msg">
+                <p id="promoMessage" class="codepromo">Code Valider</p>
+                <p id="errorcode" class="codepromo">code incorrect</p>
+                </div>
+                <p id="priceDisplay" class="codepromo"></p>
+                <p class="codepromo" id="price"></p>
+            </div>
+    </main>
+    <footer id="footer">
+        <p>©2025 SneakVibe-Tous droits reserves</p>
+        <a href="">Politique de confidentialite</a>
+        <a href="">Gestion des cookies</a>
+        <p>POWERED BY STEEVETENKO</p>
+    </footer>
+
+</body>
+</html> 
